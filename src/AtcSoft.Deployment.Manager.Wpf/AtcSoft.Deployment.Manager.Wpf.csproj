@@ -13,19 +13,20 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Atc" Version="4.0.0" />
+    <PackageReference Include="Atc" Version="4.1.0" />
     <PackageReference Include="Atc.Wpf" Version="4.3.0" />
     <PackageReference Include="Atc.Wpf.Controls" Version="4.3.0" />
     <PackageReference Include="Atc.Wpf.Components" Version="4.3.0" />
     <PackageReference Include="Atc.Wpf.FontIcons" Version="4.3.0" />
     <PackageReference Include="Atc.Wpf.Forms" Version="4.3.0" />
     <PackageReference Include="Atc.Wpf.Theming" Version="4.3.0" />
-    <PackageReference Include="Atc.XamlToolkit" Version="3.2.1" />
-    <PackageReference Include="Atc.XamlToolkit.Wpf" Version="3.2.1" />
+    <PackageReference Include="Atc.XamlToolkit" Version="4.0.0" />
+    <PackageReference Include="Atc.XamlToolkit.Wpf" Version="4.0.0" />
     <PackageReference Include="ClosedXML" Version="0.105.1" />
-    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
